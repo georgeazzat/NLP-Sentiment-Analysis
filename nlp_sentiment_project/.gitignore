@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+data/
+saved_models/bert_checkpoints/
+saved_models/*.keras
+saved_models/*.pkl
+saved_models/*.json
+saved_models/bert_sentiment_model/
